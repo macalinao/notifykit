@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3](https://github.com/macalinao/notifykit/compare/v0.1.2...v0.1.3) - 2026-12-16
+
+### Fixed
+
+- move macOS bundle settings to `[package.metadata.bundle.osx]` for cargo-bundle 0.12
+
+### Other
+
+- add crate-level README for crates.io
+- redesign app icon with dark gradient background and white bell
+- update dependencies
+
 ## [0.1.2](https://github.com/macalinao/notifykit/compare/v0.1.1...v0.1.2) - 2026-01-19
 
 ### Added

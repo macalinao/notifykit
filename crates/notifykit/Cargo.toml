@@ -1,6 +1,6 @@
 [package]
 name = "notifykit"
-version = "0.1.2"
+version = "0.1.3"
 edition.workspace = true
 license.workspace = true
 description = "macOS notification CLI with Claude Code hook support"
@@ -28,5 +28,8 @@ name = "NotifyKit"
 identifier = "com.ianm.notifykit"
 # NOTE: paths are relative to workspace root, not this file. Always run cargo bundle from workspace root.
 icon = ["resources/NotifyKit.icns"]
-osx_minimum_system_version = "10.15"
-osx_info_plist_exts = ["resources/Info.plist.extra"]
+
+# cargo-bundle >= 0.12 reads macOS settings from this sub-table.
+[package.metadata.bundle.osx]
+minimum_system_version = "10.15"
+info_plist_exts = ["resources/Info.plist.extra"]
