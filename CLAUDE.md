@@ -8,10 +8,10 @@ Always run `cargo bundle` from the **workspace root**, not from `crates/notifyki
 
 ```bash
 # Correct - from workspace root
-cargo bundle --release -p notifykit
+cargo bundle --release --format osx -p notifykit
 
 # Wrong - will not include resources
-cd crates/notifykit && cargo bundle --release
+cd crates/notifykit && cargo bundle --release --format osx
 ```
 
 This is because `cargo-bundle` resolves resource paths relative to the current working directory, not the Cargo.toml location. The `resources/` directory is at the workspace root.

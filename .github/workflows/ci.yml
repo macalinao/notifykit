@@ -70,7 +70,7 @@ jobs:
         run: cargo install cargo-bundle
 
       - name: Build app bundle
-        run: cargo bundle --release --target ${{ matrix.target }} -p notifykit
+        run: cargo bundle --release --format osx --target ${{ matrix.target }} -p notifykit
 
       - name: Verify bundle resources
         run: ./scripts/verify-bundle-resources.sh "target/${{ matrix.target }}/release/bundle/osx/NotifyKit.app"

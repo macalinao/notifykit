@@ -201,7 +201,7 @@ The `cchook` command reads Claude Code hook JSON from stdin and sends appropriat
 cargo build
 
 # Create .app bundle for testing
-cargo bundle -p notifykit
+cargo bundle --format osx -p notifykit
 
 # Install locally (release build, or --debug for debug)
 ./scripts/install

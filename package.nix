@@ -31,7 +31,7 @@ rustPlatform.buildRustPackage rec {
   ];
 
   postBuild = lib.optionalString stdenv.isDarwin ''
-    cargo bundle --release -p notifykit
+    cargo bundle --release --format osx -p notifykit
   '';
 
   installPhase = ''
