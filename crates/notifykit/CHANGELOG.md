@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.4](https://github.com/macalinao/notifykit/compare/v0.1.3...v0.1.4) - 2026-12-16
+
+### Fixed
+
+- build the release app with cargo-bundle 0.12 (nixpkgs bump); the 0.1.3 release artifact was built with cargo-bundle 0.9, which ignored the new `[package.metadata.bundle.osx]` table and dropped `LSUIElement` / `NSUserNotificationAlertStyle` from Info.plist
+- pass `--format osx` to `cargo bundle` (0.12 builds a dmg by default)
+
+### Other
+
+- drop x86_64-darwin (no longer supported by nixpkgs 26.11)
+
 ## [0.1.3](https://github.com/macalinao/notifykit/compare/v0.1.2...v0.1.3) - 2026-12-16
 
 ### Fixed

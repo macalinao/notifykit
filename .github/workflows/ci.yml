@@ -90,8 +90,6 @@ jobs:
         include:
           - system: aarch64-darwin
             runner: macos-latest
-          - system: x86_64-darwin
-            runner: macos-15-intel
     steps:
       - uses: actions/checkout@v6
 
